@@ -1,0 +1,14 @@
+# Environment Variables
+.env
+src/config.py
+__pycache__/
+*.pyc
+
+# Logs & Data
+*.log
+*.db
+debug.txt
+
+# OS
+.DS_Store
+Thumbs.db
