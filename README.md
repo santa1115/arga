@@ -73,5 +73,26 @@ python main.py
 ```
 The agent will enter an infinite loop, monitoring time and volume limits, and publishing content automatically.
 
+## 📦 Releases (For Non-Coders)
+You don't need to install Python to run ARGA.
+
+1.  **Download**: Get the latest `ARGA.exe` from the [Releases Page](../../releases).
+2.  **Setup**:
+    *   Create a folder (e.g., `ARGA`).
+    *   Put `ARGA.exe` inside.
+    *   Create a file named `config.json` next to it.
+3.  **Config**:
+    Copy the content below into `config.json` and fill in your keys:
+    ```json
+    {
+      "GEMINI_API_KEY": "YOUR_KEY",
+      "SERPER_API_KEY": "YOUR_KEY",
+      "WORDPRESS_URL": "https://yoursite.com",
+      "WORDPRESS_USER": "your_user",
+      "WORDPRESS_APP_PASSWORD": "your_password"
+    }
+    ```
+4.  **Run**: Double-click `ARGA.exe`. It will open a black window and start working!
+
 ## ⚠️ Disclaimer
 This tool is for educational purposes. Use responsibly.
